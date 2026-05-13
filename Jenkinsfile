@@ -6,14 +6,14 @@ pipeline {
     environment {
         IMAGE_NAME = "frontend-app"
         CONTAINER_NAME = "frontend-container"
-        EC2_IP = "YOUR_EC2_PUBLIC_IP"
+        EC2_IP = "3.84.243.158"
     }
 
     stages {
 
         stage('Clone Repository') {
             steps {
-                git 'YOUR_GITHUB_REPO_URL'
+                git 'https://github.com/kailashagrwl/To-Do'
             }
         }
 
